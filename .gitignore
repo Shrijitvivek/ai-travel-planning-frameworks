@@ -1,0 +1,7 @@
+my_venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.crewai/
+live_check_results.json
