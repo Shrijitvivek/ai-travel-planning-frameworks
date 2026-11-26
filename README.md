@@ -57,7 +57,6 @@ CrewAI may create internal bookkeeping files even with memory disabled. They are
 
 ## Guides and checks
 
-- [Trainer guide](trainer_guide.md): command-only quick start, example inputs, 180-minute timetable and demo cues.
 - [Student guide](student_guide.md): concepts, design, every script and every function explained. Read source comments alongside it for statement-by-statement help.
 - [Design document](design_document.md): problem statement, HLD, LLD, flowcharts, interfaces and limitations.
 - [Validation](VALIDATION.md): actual verification results and live API status.
